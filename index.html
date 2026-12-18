@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus Desk | Student registration</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script defer src="script.js"></script></head>
+<body><main class="signup-card">
+<div class="registration-panel">
+<header>✳ &nbsp; CAMPUS DESK <small>Student services</small></header>
+<h1>STUDENT<br>REGISTRATION</h1>
+<p>Complete your details to create your campus profile.</p>
+<div class="meter"><progress max="9" value="0"></progress><output>0 of 9 complete</output></div>
+<form id="regForm" action="process.php" method="post" autocomplete="off">
+<section><h2>01 &nbsp; Personal details</h2>
+<label>Full name<input name="name" placeholder="Full name" required maxlength="80"></label>
+<label>Date of birth<input type="date" name="dob" required></label>
+<label>Gender<select name="gender" required><option value="">Choose an option</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select></label>
+</section>
+<section><h2>02 &nbsp; Academic details</h2>
+<label>USN<input name="usn" placeholder="USN" required maxlength="24"></label>
+<label>Course<select name="course" required><option value="">Choose course</option><option>CSE</option><option>AIML</option><option>ECE</option><option>ISE</option></select></label>
+<label>Semester<select name="semester" required><option value="">Choose semester</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+</section>
+<section><h2>03 &nbsp; Contact details</h2>
+<label>Email<input type="email" name="email" placeholder="Email address" required></label>
+<label>Mobile number (10 digits)<input type="tel" name="mobile" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required></label>
+<label>Address<textarea rows="1" name="address" placeholder="Residential address" maxlength="300" required></textarea></label></section>
+<footer><button type="reset">Clear form</button><button>Submit registration →</button></footer>
+</form></div>
+<aside class="visual-panel" aria-label="Aqua campus desk theme">
+  <div class="water-glow"></div>
+  <div class="hero-copy"><span>WELCOME TO</span><strong>CAMPUS<br>DESK</strong><em>YOUR STUDENT SPACE</em></div>
+</aside>
+</main></body></html>

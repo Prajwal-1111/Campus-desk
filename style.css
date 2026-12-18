@@ -1,0 +1,71 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:clamp(18px,4vw,58px);display:grid;place-items:center;overflow-x:hidden;color:#08335b;background:#081416;font:15px/1.4 "Trebuchet MS","Segoe UI",sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 18% 6%,#c4ffff27 0 2%,transparent 23%),radial-gradient(circle at 72% 70%,#0cd3d055 0 3%,transparent 25%),linear-gradient(125deg,#002d32,#0b6e74 45%,#003c68);filter:saturate(1.35)}
+.signup-card{width:min(1120px,100%);min-height:650px;margin:auto;display:grid;grid-template-columns:minmax(360px,43%) 1fr;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 26px 70px #000a}
+.registration-panel{position:relative;z-index:2;padding:clamp(30px,4vw,62px);background:#fff;clip-path:polygon(0 0,93% 0,100% 8%,95% 15%,100% 23%,94% 30%,100% 39%,94% 48%,100% 58%,94% 68%,100% 78%,95% 88%,100% 100%,0 100%)}
+header,footer,.meter{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{font-weight:900;letter-spacing:1.4px;color:#0b7790;font-size:12px}.registration-panel small,output{font:12px "Segoe UI",sans-serif;letter-spacing:0;white-space:nowrap;color:#487186}
+h1{font-size:clamp(31px,4vw,48px);letter-spacing:.02em;line-height:.96;margin:42px 0 14px;color:#0a315b;font-weight:900}.registration-panel>p{color:#69808d;margin:0 0 19px;max-width:290px;font-size:13px}
+.meter{margin:0 0 18px}.meter progress{accent-color:#25cfcf;width:100%;height:7px;border-radius:20px;overflow:hidden}.meter output{font-size:10px;color:#64909b}
+form{display:grid;gap:8px}.registration-panel section{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;padding:0;border:0}.registration-panel h2{display:none}.registration-panel label{font-size:0;font-weight:600}.registration-panel section label:first-of-type{grid-column:span 2}
+input,select,textarea,button{display:block;width:100%;min-width:0;font:14px "Trebuchet MS","Segoe UI",sans-serif;padding:10px 13px;border-radius:24px;border:0;background:#b6eeee;color:#073b56;margin:0;min-height:39px}input::placeholder{color:#23677a}select{appearance:auto}textarea{resize:vertical;border-radius:15px;min-height:48px}.registration-panel section:nth-of-type(3) label:last-child{grid-column:span 2}
+:focus-visible{outline:3px solid #1bcbcd;outline-offset:2px}.registration-panel footer{margin-top:11px}.registration-panel button{width:auto;cursor:pointer;padding:10px 18px;background:linear-gradient(90deg,#25d1d3,#23b9ca);color:#fff;font-weight:900;letter-spacing:.04em;box-shadow:0 7px 15px #23bfc855}.registration-panel button:hover{filter:brightness(.92)}.registration-panel button[type=reset]{background:#efffff;color:#16849b;box-shadow:none}
+.visual-panel{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 35% 23%,#4df4e6 0 5%,transparent 24%),radial-gradient(ellipse at 55% 65%,#079fa7 0 9%,transparent 43%),linear-gradient(135deg,#0ac7be 0%,#057ca2 49%,#003762 100%)}
+.visual-panel:before,.visual-panel:after{content:"";position:absolute;inset:-30%;z-index:-1;background:repeating-radial-gradient(ellipse at 20% 30%,#a7ffdf35 0 2px,transparent 3px 19px);transform:rotate(-17deg);mix-blend-mode:screen}.visual-panel:after{background:radial-gradient(circle at 50% 50%,#002e5c80,transparent 38%),linear-gradient(110deg,transparent 44%,#afffe12b 45% 46%,transparent 47%);inset:0;transform:none}
+.water-glow{position:absolute;width:300px;height:300px;left:20%;top:13%;border:3px solid #e4ffffa3;border-radius:48% 52% 52% 45%;transform:rotate(28deg);box-shadow:0 0 0 18px #78ffff1c,0 0 80px #a4ffff77}.water-glow:before,.water-glow:after{content:"";position:absolute;height:4px;width:360px;left:-34px;top:44%;background:#003d59;border-radius:50%;box-shadow:0 45px #003d59;transform:rotate(-20deg)}
+.hero-copy{position:absolute;right:8%;bottom:12%;display:grid;text-align:right;color:white;text-shadow:0 3px 4px #00284d}.hero-copy span{font-size:13px;font-weight:700;letter-spacing:.22em}.hero-copy strong{font-size:clamp(45px,6vw,82px);line-height:.81;letter-spacing:.03em}.hero-copy em{font-size:16px;font-style:normal;font-weight:900;letter-spacing:.12em;margin-top:10px}
+main:not(.signup-card){max-width:860px;margin:auto;background:white;border-radius:24px;padding:clamp(20px,4vw,48px);box-shadow:0 20px 60px #0004}main:not(.signup-card) section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 20px;padding:22px 0;border-bottom:1px solid #deebe6}main:not(.signup-card) h2{grid-column:1/-1}main:not(.signup-card) footer{margin-top:22px}main:not(.signup-card) a{color:#087b91}
+@media(max-width:780px){body{padding:0;display:block}.signup-card{min-height:100vh;border-radius:0;grid-template-columns:1fr}.registration-panel{clip-path:none;padding:32px 25px}.visual-panel{min-height:265px;order:-1}.hero-copy{bottom:13%;right:8%}h1{margin-top:25px}.registration-panel small{display:none}}
+@media print{.visual-panel{display:none}.signup-card{display:block;box-shadow:none}.registration-panel{clip-path:none}body{background:white;padding:0}}
+
+/* Reference image supplied by the user: retain its exact reef-and-kayak artwork. */
+body{background:#171717}
+body:before{display:none}
+.signup-card{width:min(1017px,100%);min-height:752px;grid-template-columns:42% 58%;border-radius:28px;background:url("assets/reef-kayak-reference.png") center/cover no-repeat;box-shadow:0 22px 48px #000b}
+.registration-panel{margin:76px 0 68px 35px;padding:clamp(28px,3.4vw,52px);clip-path:polygon(0 0,88% 0,96% 3%,91% 7%,98% 11%,91% 15%,97% 20%,90% 25%,98% 30%,91% 36%,97% 42%,90% 48%,98% 55%,91% 62%,98% 69%,91% 77%,98% 85%,92% 92%,100% 100%,0 100%);box-shadow:0 9px 12px #002c384d}
+.visual-panel{background:url("assets/reef-kayak-reference.png") 45% center/auto 100% no-repeat}
+.visual-panel:before,.visual-panel:after,.visual-panel>*{display:none}
+.registration-panel h1{margin-top:31px;font-size:clamp(30px,3.6vw,43px)}
+.registration-panel>p{margin-bottom:12px}.meter{margin-bottom:12px}.registration-panel section{gap:7px 9px}.registration-panel footer{margin-top:8px}
+@media(max-width:780px){.signup-card{width:100%;min-height:100vh;grid-template-columns:1fr;background-position:center;background-size:cover}.registration-panel{margin:0;clip-path:none}.visual-panel{min-height:270px;background-position:75% center;background-size:cover}}
+
+/* Forest shrine theme, based on the supplied reference image. */
+body{background:#08110e;color:#eef6e9}
+.signup-card{width:min(1120px,100%);min-height:730px;padding:0;grid-template-columns:minmax(385px,43%) 1fr;background:#0e2921 url("assets/forest-shrine-reference.png") left center/cover no-repeat;border:1px solid #b8efd126;box-shadow:0 28px 80px #000c}
+.registration-panel{margin:44px 0 44px 48px;padding:clamp(30px,3.5vw,54px);clip-path:none;border-radius:20px;background:linear-gradient(145deg,#071d1eea,#102d27db);border:1px solid #c8f5d530;box-shadow:0 18px 38px #00110d85;backdrop-filter:blur(9px)}
+.visual-panel{background:transparent}.visual-panel:before,.visual-panel:after,.visual-panel>*{display:none}
+header{color:#bcecc5;text-shadow:0 1px 8px #000}.registration-panel small,.meter output{color:#b7d4bd}.registration-panel h1{color:#f0f7dd;text-shadow:0 3px 16px #000;font-family:Georgia,"Times New Roman",serif;letter-spacing:.045em}.registration-panel>p{color:#d0e2d0}.meter progress{accent-color:#8dd391;filter:drop-shadow(0 0 4px #91ff9a80)}
+input,select,textarea{background:#d5eddbeb;color:#12382a;border:1px solid #b8e7c7;box-shadow:inset 0 1px #fff8}select{color:#173a2c}.registration-panel button{background:linear-gradient(90deg,#6eaa70,#93c875);color:#0d271a;box-shadow:0 8px 18px #0007}.registration-panel button[type=reset]{background:#eff8e8;color:#315c3c}.registration-panel button:hover{filter:brightness(1.12)}
+@media(max-width:780px){.signup-card{width:100%;min-height:100vh;display:block;background-position:40% center}.registration-panel{margin:0;min-height:100vh;border-radius:0;border:0;background:linear-gradient(180deg,#071d1eb8,#102d27c4)}.registration-panel h1{max-width:100%;font-size:clamp(24px,7.2vw,34px);letter-spacing:0;line-height:.94;overflow-wrap:anywhere}}
+
+/* Liquid-glass controls adapted for this plain HTML/PHP form. */
+.registration-panel input:focus,.registration-panel select:focus,.registration-panel textarea:focus{outline:3px solid #09d4d3;outline-offset:2px;box-shadow:0 0 0 5px #001d1dcc,0 0 18px #13e8dd83}
+.registration-panel footer button{position:relative;overflow:hidden;isolation:isolate;border:1px solid #dfffe06b;backdrop-filter:blur(9px);transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}
+.registration-panel footer button:before{content:"";position:absolute;inset:1px;border-radius:inherit;z-index:-1;background:linear-gradient(180deg,#ffffff55 0%,#ffffff12 38%,transparent 39%);pointer-events:none}
+.registration-panel footer button:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 12px 22px #0009,0 0 14px #a9ef9b4d}.registration-panel footer button:active{transform:translateY(1px);filter:brightness(.93)}
+
+/* Dark liquid-glass buttons for every form action. */
+.registration-panel footer button,.registration-panel footer button[type=reset]{min-height:52px;padding:0 28px;border:1px solid #ffffff80;border-radius:999px;background:linear-gradient(180deg,#3a3a3ade 0%,#151515f2 45%,#050505 100%);color:#f7f7f7;font-weight:700;letter-spacing:0;box-shadow:0 0 6px #ffffff15,0 4px 13px #000b,inset 3px 3px .5px -3px #ffffff9e,inset -3px -3px .5px -3px #ffffffd9,inset 1px 1px 1px -.5px #ffffff99,inset -1px -1px 1px -.5px #ffffff99,inset 0 0 6px 6px #ffffff16,inset 0 0 2px 2px #ffffff0f;backdrop-filter:blur(12px)}
+.registration-panel footer button:before{inset:1px;background:linear-gradient(180deg,#ffffff3d 0%,#ffffff08 43%,transparent 51%)}
+.registration-panel footer button:hover{transform:translateY(-2px) scale(1.025);filter:brightness(1.13);box-shadow:0 0 8px #ffffff2e,0 12px 22px #000c,inset 3px 3px .5px -3px #ffffffb3,inset -3px -3px .5px -3px #ffffffdf}.registration-panel footer button:active{transform:translateY(2px) scale(.985);filter:brightness(.88)}
+
+/* Matching light liquid-glass treatment for every input control. */
+.registration-panel input,.registration-panel select,.registration-panel textarea{border:1px solid #effff0b8;background:linear-gradient(145deg,#effff0e8 0%,#c5e2d0dc 58%,#abd2c0dc 100%);box-shadow:0 2px 7px #001b153d,inset 2px 2px .5px -1px #ffffffd9,inset -2px -2px .5px -1px #7fae98b3,inset 0 1px 5px #ffffff99;backdrop-filter:blur(10px);transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}
+.registration-panel input:hover,.registration-panel select:hover,.registration-panel textarea:hover{border-color:#ffffff;box-shadow:0 4px 10px #001b1552,inset 2px 2px .5px -1px #fff,inset -2px -2px .5px -1px #7fae98cc,inset 0 1px 6px #ffffffb3}
+.meter progress{border:1px solid #effff06b;border-radius:999px;background:#102e27cc;box-shadow:0 1px 5px #0008,inset 0 1px 4px #0008}.meter progress::-webkit-progress-bar{border-radius:999px;background:#102e27cc}.meter progress::-webkit-progress-value{border-radius:999px;background:linear-gradient(90deg,#bff5cb,#72b985);box-shadow:inset 0 1px #ffffff8c}.meter progress::-moz-progress-bar{border-radius:999px;background:linear-gradient(90deg,#bff5cb,#72b985)}
+
+/* Transparent glass finish: let the shrine image remain visible behind controls. */
+.registration-panel input,.registration-panel select,.registration-panel textarea{background:linear-gradient(145deg,#eaffef61 0%,#b6e3ca48 58%,#8ec6aa42 100%);border-color:#edfff2c9;color:#f1fff6;box-shadow:0 3px 9px #001b1552,inset 2px 2px 1px -1px #ffffffd9,inset -2px -2px 1px -1px #6f9f89a8,inset 0 1px 8px #ffffff73;backdrop-filter:blur(16px) saturate(1.15)}
+.registration-panel input::placeholder,.registration-panel textarea::placeholder{color:#d9f6e7d9}.registration-panel select{color:#edfff5}.registration-panel select option{background:#153b30;color:#effff5}
+.registration-panel footer button,.registration-panel footer button[type=reset]{background:linear-gradient(180deg,#6a6a6a73 0%,#171717a8 46%,#020202a8 100%);border-color:#ffffff9c;box-shadow:0 0 7px #ffffff24,0 4px 13px #0009,inset 3px 3px 1px -3px #ffffffb0,inset -3px -3px 1px -3px #ffffffcf,inset 0 0 7px 5px #ffffff18;backdrop-filter:blur(16px) saturate(1.2)}
+.meter progress,.meter progress::-webkit-progress-bar{background:#0b251b73;backdrop-filter:blur(12px)}
+
+/* Crop the dark screenshot margins embedded in the supplied forest reference. */
+.signup-card{background-size:calc(100% + 42px) calc(100% + 144px);background-position:-34px -17px}
+@media(max-width:780px){.signup-card{background-size:calc(100% + 42px) calc(100% + 144px);background-position:-34px -17px}}
+
+/* Keep every contact field aligned to the full form width. */
+.registration-panel section:nth-of-type(3) label:nth-of-type(2){grid-column:span 2}
+
+/* Submitted registration summary: preserve a bright card with high-contrast data. */
+.summary-card{background:#fbfffc!important;color:#173b31!important}.summary-card header{color:#12795e!important;text-shadow:none}.summary-card h1{color:#083d72!important}.summary-card>p{color:#48685d!important}.summary-card section{color:#183f35;border-color:#cfe5d9!important}.summary-card section strong{color:#1b715d!important}.summary-card section p{color:#193e34!important;font-weight:600}.summary-card footer{border-color:#cfe5d9}.summary-card footer a{color:#08745c!important}.summary-card footer button{background:#aee9e8!important;color:#073b56!important;border:0;box-shadow:none}
