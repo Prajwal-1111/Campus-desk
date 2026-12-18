@@ -1,13 +1,8 @@
 {
-  "functions": {
-    "api/process.php": {
-      "runtime": "vercel-php@0.9.0"
-    }
-  },
   "rewrites": [
     {
       "source": "/process.php",
-      "destination": "/api/process.php"
+      "destination": "/api/process"
     }
   ]
 }
